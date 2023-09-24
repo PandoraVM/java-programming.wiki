@@ -54,14 +54,14 @@ No exemplo fornecido, o Git está informando que você está no branch `002-init
 
 Nesse caso, não há conflitos a serem resolvidos. Você pode mudar para outro branch com segurança.
 
-### **Conclusão:**
+## **Conclusão:**
 
 * O Git fornece várias ferramentas para ajudar os desenvolvedores a resolver conflitos.
 * A melhor solução para você dependerá da sua situação específica.
 
 ---
 
-### **Como evitar conflitos no Git**
+## **Como evitar conflitos no Git**
 
 Além de saber como resolver conflitos, é importante saber como evitá-los. Aqui estão algumas dicas:
 
@@ -85,7 +85,7 @@ Aqui estão alguns exemplos de conflitos que podem ocorrer no Git:
 * **Conflitos de remoção:** Isso ocorre quando duas ou mais pessoas removem texto ou alterações do mesmo local em um arquivo.
 * **Conflitos de substituição:** Isso ocorre quando duas ou mais pessoas fazem alterações diferentes no mesmo local em um arquivo.
 
-**Como resolver conflitos**
+## **Como resolver conflitos**
 
 Se você encontrar um conflito, precisará resolvê-lo antes de poder continuar. Aqui estão algumas dicas para resolver conflitos:
 
@@ -94,7 +94,7 @@ Se você encontrar um conflito, precisará resolvê-lo antes de poder continuar.
 * **Resolva o conflito:** Você pode resolver o conflito manualmente, usando o editor de conflitos do Git ou usando o comando `git checkout`.
 * **Commite as alterações resolvidas:** Depois de resolver o conflito, commite as alterações resolvidas.
 
-### **Conclusão**
+## **Conclusão**
 
 Ao seguir estas dicas, você pode ajudar a evitar conflitos no Git e tornar o processo de desenvolvimento mais suave.
 
