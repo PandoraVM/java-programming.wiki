@@ -1,5 +1,3 @@
-## Anotações  
-
 As anotações @NotNull, @NotEmpty e @NotBlank são usadas para validar os dados recebidos em um formulário ou requisição HTTP. Elas são úteis para garantir que os dados sejam válidos e consistentes.  
 
 ### @NotNull   
