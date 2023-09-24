@@ -1,5 +1,3 @@
-# Git and GitHub
-
 ## Como resolver conflitos no Git por linha de comando
 
 ### **Introdução** 
