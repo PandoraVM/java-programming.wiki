@@ -78,16 +78,78 @@ O código acima usa as anotações `@NotNull`, `@NotEmpty` e `@NotBlank` para va
 
 As anotações de validação `@NotNull`, `@NotEmpty` e `@NotBlank` são ferramentas úteis para validar os dados recebidos em um formulário ou requisição HTTP. Elas ajudam a garantir que os dados sejam válidos e consistentes, o que pode evitar erros e problemas no seu aplicativo.
 
+---
+
 **Outras anotações de validação**
 
-Além das anotações `@NotNull`, `@NotEmpty` e `@NotBlank`, existem outras anotações de validação disponíveis no Java Spring Boot. Algumas delas são:
+**@Size**
 
-* `@Size`: Usada para validar o tamanho de uma coleção, matriz ou string.
-* `@Min` e `@Max`: Usadas para validar o valor mínimo e máximo de um campo numérico.
-* `@Email`: Usada para validar se um campo é um endereço de e-mail válido.
-* `@Pattern`: Usada para validar se um campo corresponde a um padrão de expressão regular específico.
-* `@Range`: Usada para validar se um campo numérico está dentro de um determinado intervalo.
+A anotação `@Size` é usada para validar o tamanho de uma coleção, matriz ou string. Ela pode ser usada para validar se o tamanho do campo é maior, menor ou igual a um valor específico.
+
+**Exemplo:**
+
+```java
+@Size(min = 5, max = 100)
+private String nome;
+```
+
+Este código valida que o tamanho do campo `nome` seja maior ou igual a 5 caracteres e menor ou igual a 100 caracteres.
+
+**@Min e @Max**
+
+As anotações `@Min` e `@Max` são usadas para validar o valor mínimo e máximo de um campo numérico.
+
+**Exemplo:**
+
+```java
+@Min(18)
+@Max(65)
+private int idade;
+```
+
+Este código valida que o valor do campo `idade` seja maior ou igual a 18 anos e menor ou igual a 65 anos.
+
+**@Email**
+
+A anotação `@Email` é usada para validar se um campo é um endereço de e-mail válido.
+
+**Exemplo:**
+
+```java
+@Email
+private String email;
+```
+
+Este código valida que o campo `email` seja um endereço de e-mail válido.
+
+**@Pattern**
+
+A anotação `@Pattern` é usada para validar se um campo corresponde a um padrão de expressão regular específico.
+
+**Exemplo:**
+
+```java
+@Pattern(regexp = "^[0-9]{11}$")
+private String cpf;
+```
+
+Este código valida que o campo `cpf` seja um CPF válido.
+
+**@Range**
+
+A anotação `@Range` é usada para validar se um campo numérico está dentro de um determinado intervalo.
+
+**Exemplo:**
+
+```java
+@Range(min = 1000, max = 10000)
+private double salario;
+```
+
+Este código valida que o valor do campo `salario` esteja entre 1000 e 10000 reais.
 
 **Considerações finais**
 
-As anotações de validação são uma ferramenta poderosa que pode ajudar a garantir a qualidade dos dados recebidos pelo seu aplicativo.
+As anotações de validação são uma ferramenta poderosa que pode ajudar a garantir a qualidade dos dados recebidos pelo seu aplicativo. Elas podem ser usadas para validar uma ampla variedade de campos, incluindo campos numéricos, strings, coleções e matrizes.
+
+Ao usar anotações de validação, você pode ajudar a evitar erros e problemas no seu aplicativo, garantindo que os dados recebidos sejam válidos e consistentes.
